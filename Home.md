@@ -10,7 +10,7 @@ we partition the random effect into variance components for observed SMD *i* and
 The two variance components allow for the computation of an intraclass correlation.
 In addition, study-level mean age and years of education are included as covariates.
 
-* Age is centered around a mean of 51.1.
+* Age is centered around a mean of 51.3.
 * Education is centered around a mean of 14.5.
 
 Therefore, the main effects from the models with these covariates are the estimates at the covariate means.
