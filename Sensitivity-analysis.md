@@ -8,3 +8,4 @@ A number of sensitivity analyses were produced.
 1. Restrict data to short-term follow-up data, <12 months, ([SensE](https://github.com/benjamin-chan/CogImpAfterBreastCaACT/tree/SensE))
 1. Substitute short-term follow-up observations, <12 months, as the pre-period ([SensF](https://github.com/benjamin-chan/CogImpAfterBreastCaACT/tree/SensF))
     * This estimates the effect from short-term post-treatment to long-term post-treatment, instead of pre-treatment to long-term post-treatment
+1. Exclude Ahles and Bender 2006 ([SensG](https://github.com/benjamin-chan/CogImpAfterBreastCaACT/tree/SensG))
